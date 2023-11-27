@@ -11,3 +11,5 @@ Para la selección de materiales, es de suma importancia la investigación previ
 
 ## Diagrama de Flujo
 A través de este diagrama se evidencia el funcionamiento del prototipo a la hora de interactuar con el usuario final, se muestra el paso a paso del proceso de uso de Bici-Chaleco.
+
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/Diagrama%20de%20flujo.jpeg)
