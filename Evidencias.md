@@ -32,3 +32,4 @@ A través del desarrollo del proyecto se presentaron los siguientes desafíos:
 
 ![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/Fotograf%C3%ADas%20del%20Proceso/Circuito%20final.jpeg)
 
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/Fotograf%C3%ADas%20del%20Proceso/Funcionamiento%20de%20las%20LED.jpeg)
