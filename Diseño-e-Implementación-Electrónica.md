@@ -18,3 +18,8 @@ Por medio de la herramienta KiCad se desarrollo la PCB que permite facilitar el 
 ![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Dise%C3%B1o%20esquematico%202.png)
 
 ### Diseño Layout 
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Layout.png)
+
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Layout%202.png)
+
+### Diseño Final
