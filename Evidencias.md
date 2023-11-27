@@ -1,4 +1,4 @@
-El desarrollo del proyecto se desenvolvió en distintas fases:
+A través del desarrollo del proyecto se presentaron los siguientes desafíos:
 
 1. Se realizo la primera selección de materiales, sin embargo, eran componentes muy costos y difíciles de conseguir por lo cual se decidió por cambiar el diseño original del chaleco a uno aun mas sencillo, modificar el diagrama tecnológico y redefinir componentes.
 
