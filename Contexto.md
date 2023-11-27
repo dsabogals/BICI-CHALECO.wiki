@@ -15,6 +15,7 @@ Específicos:
 El alcance del chaleco propuesto abarca la creación de un dispositivo innovador y tecnológico diseñado específicamente para mejorar la seguridad de los ciclistas en entornos urbanos. Este chaleco se enfocará en incrementar la visibilidad de los ciclistas mediante la incorporación de un sistema de luces LED, actuando como una señalización dinámica para indicar giros, frenadas y otros mensajes clave. El proyecto se propone impactar positivamente la seguridad individual de los ciclistas y promover la coexistencia armoniosa en las carreteras, al mismo tiempo que fomenta la movilidad sostenible. El diseño se orientará hacia la accesibilidad y facilidad de uso, priorizando la comodidad del ciclista durante su experiencia de viaje.
 
 ## Cronograma
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/Cronograma.png)
 
 
 
