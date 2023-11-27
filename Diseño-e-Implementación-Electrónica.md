@@ -10,7 +10,10 @@ A continuación se mostrara el trabajo realizado en clase junto con el profesor,
 A través de las clases se desarrollaron correcciones y sugerencias para facilitar conexiones, se redefinieron las características del dispositivo y se reasignaron componentes por unos mas eficientes y sencillos.
 
 ## Diseño de PCB
-Por medio de la herramienta KiCad se desarrollo la PCB que permite facilitar el circuito. A la hora de diseñar la PCB se tuvieron en cuenta componentes para agregar como el ESP-32, los RJ9, portador de pila, el MHCD-42, entre otros elementos importantes para el funcionamiento del prototipo, luego de esto se realiza el ruteo correspondiente y se imprime la placa de circuitos.
+
+El uso de PCBs es esencial en la fabricación de dispositivos electrónicos debido a sus numerosas ventajas. Estas placas proporcionan una estructura organizada para la disposición eficiente de componentes, garantizando conexiones eléctricas estables y reduciendo la posibilidad de fallos. La compactación del diseño permite dispositivos más pequeños y eficientes, mientras que la facilidad de ensamblaje y producción en masa asegura consistencia y calidad. Las PCBs facilitan el diagnóstico y mantenimiento, permitiendo una identificación rápida de problemas. Su diseño modular y capacidad para optimizar la eficiencia eléctrica hacen de las PCBs una herramienta fundamental en el desarrollo de dispositivos electrónicos como el de nuestro proyecto.
+
+Es por esto que, por medio de la herramienta KiCad se desarrollo la PCB donde se tuvieron en cuenta componentes para agregar como el ESP-32, los RJ9, portador de pila, el MHCD-42, entre otros elementos importantes para el funcionamiento del prototipo para finalmente realizar el ruteo correspondiente e imprimir la placa de circuitos.
 
 ### Diseño Esquemático
 ![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Dise%C3%B1o%20esquematico.png)
@@ -28,3 +31,4 @@ Por medio de la herramienta KiCad se desarrollo la PCB que permite facilitar el 
 ![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Dise%C3%B1o%20Final%202.jpeg)
 
 ### Componentes Soldados
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Componentes%20Soldados.jpeg)
