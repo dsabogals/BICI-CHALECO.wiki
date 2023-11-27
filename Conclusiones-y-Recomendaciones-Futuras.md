@@ -13,3 +13,6 @@ Para próximos proyectos es necesario consideras estas recomendaciones:
 3. Se debe considerar cada material y no dar por hecho que funcionan, se debe probar cada componente antes de usarlo junto con otros.
 4. Establecer prácticas de respaldo robustas tanto para el código como para el hardware. Esto garantizará la recuperación de información importante en caso de problemas con el reconocimiento del ESP-32 u otros contratiempos técnicos.
 5. Mantener documentación detallada a lo largo de todo el proceso de desarrollo. Esto facilitará la identificación y resolución de problemas, además de ser valiosa para futuras mejoras o desarrollos relacionados.
+
+## Referente
+Bici-Chaleco surgió de algunos videos sobre proyectos tecnológicos ya realizados anteriormente, sin embargo, cabe resaltar que se añadió nuestro toque de originalidad e innovación modificando distintos aspectos que mejoran el funcionamiento y lo hacen mas sencillo. Entre los referentes que tomamos esta:[5 Proyectos Tecnológicos INCREÍBLES hechos con ARDUINO](https://www.youtube.com/watch?v=VbKTcvwwBrI) y [How to make a Turn signal Biking jacket with arduino and Neo Pixels](https://www.youtube.com/watch?v=x6L_5d3IeKQ)
