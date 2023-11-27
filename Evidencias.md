@@ -10,4 +10,4 @@ El desarrollo del proyecto se desenvolvió en distintas fases:
 
 5. La programación de los botones como queríamos resulto ser mas difícil de lo planeado por lo cual se cambio la idea inicial por la repetición del patrón de las luces una cantidad de veces especifica.
 
-6. 
+6. El código fue probado por otro ESP-32, cuando se fue a ingresar al ESP-32 soldado a la placa nos dimos cuenta que el Thonny no lo reconocía, se intento desoldar para cambiarlo sin embargo no se logro de ningún modo. El circuito fue trasladado a una protoboard.
