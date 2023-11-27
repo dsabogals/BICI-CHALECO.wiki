@@ -1,3 +1,3 @@
 ## Código
 
-Para la programación de los botones y las luces LED se uso...
+Para la programación de los botones y las luces LED se usó el lenguaje de MycroPython, mediante el uso del modulo "machine" para controlar los pines de salida del microcontrolador y el módulo "neopixel" para poder programar las luces LED. <br><br> El código se basa en el uso de un bucle While true, el cuál estará evaluando continuamente los estados de los botones del chaleco, permitiendo así identificar que, cuando uno se active, éste enviará la señal al microcontrolador y a su respectivo LED, haciendo que se enciendan todos los LED de la señal uno por uno y se mantengan encendidos durante 20 segundos para finalmente ser apagados. A continuación el código y su estructura:  (insertar imagenes, codigo)****
