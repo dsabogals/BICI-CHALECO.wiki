@@ -11,3 +11,8 @@ A través de las clases se desarrollaron correcciones y sugerencias para facilit
 
 ## Diseño de PCB
 Por medio de la herramienta KiCad se desarrollo la PCB que permite facilitar el circuito. A la hora de diseñar la PCB se tuvieron en cuenta componentes para agregar como el ESP-32, los RJ9, portador de pila, el MHCD-42, entre otros elementos importantes para el funcionamiento del prototipo, luego de esto se realiza el ruteo correspondiente y se imprime la placa de circuitos.
+
+### Diseño Esquemático
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Dise%C3%B1o%20esquematico.png)
+
+![](https://github.com/dsabogals/BICI-CHALECO/blob/main/Evidencias/PCB/Dise%C3%B1o%20esquematico%202.png)
