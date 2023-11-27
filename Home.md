@@ -21,3 +21,5 @@ En el siguiente póster se encuentra más información del proyecto, que fue exp
 A continuación podrán observar a través de un video el resultado final de todo el proceso de desarrollo del dispositivo, una breve explicación de la problemática, nuestra solución, funcionamiento y conclusiones.
 
 Para mas información sobre el proceso de diseño y creación de Bici-Chaleco visite las paginas siguientes.👷⚙️
+
+https://youtu.be/QOd2knb0Djw
