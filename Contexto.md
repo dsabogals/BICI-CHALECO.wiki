@@ -1,11 +1,10 @@
-# **CONTEXTO**
-
 ## Problemática
 La problemática que nuestro proyecto "Bici-Chaleco" busca abordar radica en la creciente preocupación por la seguridad de los ciclistas en entornos urbanos. A medida que la movilidad sostenible se vuelve más común, los ciclistas se enfrentan a desafíos considerables al compartir las vías públicas con otros vehículos. La falta de visibilidad adecuada y la ausencia de señalización efectiva aumentan el riesgo de accidentes y crean un entorno inseguro para los ciclistas.
 
 ## Objetivos
 General:
 * Crear un chaleco con direccionales para ciclistas.
+
 Específicos:
 * Mejorar la visibilidad del usuario en las calles.
 * Contribuir a la seguridad individual y colectivo.
